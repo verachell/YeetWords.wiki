@@ -1,0 +1,1 @@
+For a hierarchical directory, see the [homepage for this Wiki](https://github.com/verachell/YeetWords/wiki)
