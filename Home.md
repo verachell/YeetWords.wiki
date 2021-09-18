@@ -5,9 +5,9 @@
 ## Contents
 ### General information
  
-[YeetWords basics: Your data, your program structure, and variables](https://github.com/verachell/YeetWords/wiki/Program-Structure-and-Variables)  
-[QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial) 
-[AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)  
+[YeetWords basics: Your data, your program structure, and variables](https://github.com/verachell/YeetWords/wiki/YeetWords-basics:-Your-data,-your-program-structure,-and-variables)  
+[QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)   
+[AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)    
 
 ### YeetWords commands and how to use them
 
