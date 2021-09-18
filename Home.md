@@ -29,7 +29,7 @@
 [UPCASE](https://github.com/verachell/YeetWords/wiki/UPCASE)  
 [LOWCASE](https://github.com/verachell/YeetWords/wiki/LOWCASE)  
 [SUPCASE](https://github.com/verachell/YeetWords/wiki/SUPCASE)  
-SLOWCASE  
+[SLOWCASE](https://github.com/verachell/YeetWords/wiki/SLOWCASE)  
 DISPLAY  
 DESC  
 CALL  
