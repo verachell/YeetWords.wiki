@@ -28,7 +28,7 @@
 [WORDJOIN](https://github.com/verachell/YeetWords/wiki/WORDJOIN)  
 [UPCASE](https://github.com/verachell/YeetWords/wiki/UPCASE)  
 [LOWCASE](https://github.com/verachell/YeetWords/wiki/LOWCASE)  
-SUPCASE  
+[SUPCASE](https://github.com/verachell/YeetWords/wiki/SUPCASE)  
 SLOWCASE  
 DISPLAY  
 DESC  
