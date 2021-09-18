@@ -25,7 +25,7 @@
 [NEWLINE](https://github.com/verachell/YeetWords/wiki/NEWLINE)  
 [FORMAT](https://github.com/verachell/YeetWords/wiki/FORMAT)  
 [RECITE](https://github.com/verachell/YeetWords/wiki/RECITE)  
-WORDJOIN  
+[WORDJOIN](https://github.com/verachell/YeetWords/wiki/WORDJOIN)  
 UPCASE  
 LOWCASE  
 SUPCASE  
