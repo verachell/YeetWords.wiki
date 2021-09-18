@@ -15,7 +15,7 @@
 [ASSIGNCATALOG](https://github.com/verachell/YeetWords/wiki/ASSIGNCATALOG)    
 [LOOP](https://github.com/verachell/YeetWords/wiki/LOOP)   
 [GEN](https://github.com/verachell/YeetWords/wiki/GEN)   
-ASSIGNGEN  
+[ASSIGNGEN](https://github.com/verachell/YeetWords/wiki/ASSIGNGEN)  
 REFGENDER  
 SHIFT  
 SHUFFLE  
