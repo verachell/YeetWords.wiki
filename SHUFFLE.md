@@ -1,6 +1,6 @@
 SHUFFLE allows you to change the ordering of gen items. 
 
-For example, suppose you had a gen called ```person``` which had 5 people in it. Only one of these is considered active at any time. If you were to use the SHIFT command, that would move the active one to the next item, but the order would remain the same. If you want to change the order of the gen items, you would use the SHUFFLE command.
+For example, suppose you had a gen called ```person``` which had 5 people in it. Only one of these is considered active at any time. If you were to use the SHIFT command, that would move the active one to the next item, but the order would remain the same. If you want to change the order of the gen items, you would use the SHUFFLE command. SHUFFLE randomly re-orders that gen.
 
 ## Syntax
 
