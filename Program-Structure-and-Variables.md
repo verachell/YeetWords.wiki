@@ -169,13 +169,13 @@ The program should not drop out into the Ruby interpreter (if that is the case, 
 
 ***
 
-#### Here is an example of the normal YeetWords error handling system:
+**Here is an example of the normal YeetWords error handling system:**
 This is a normal response to an error:
 
 ![YeetWords error handling system](https://github.com/verachell/Documentation-Images/blob/3ce4e5e57a804228802c8b2c7b29ff89de6c37dc/yeetwords-images/YeetWords-error-report-example_500.jpg)
 
 ***
-#### You should NOT drop out into the Ruby interpreter like this - if you do, please contact me!
+** You should NOT drop out into the Ruby interpreter like this - if you do, please contact me!**
 Send as much info as possible - raise an issue on the repo or email veranote@tutanota.com
 
 ![Dropping out into the Ruby interpreter](https://github.com/verachell/Documentation-Images/blob/3ce4e5e57a804228802c8b2c7b29ff89de6c37dc/yeetwords-images/Ruby-interpreter-example_500.jpg)
