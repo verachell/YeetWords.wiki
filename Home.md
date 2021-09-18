@@ -23,7 +23,7 @@
 [NEWCHAPTER](https://github.com/verachell/YeetWords/wiki/NEWCHAPTER)  
 [NEWPARA](https://github.com/verachell/YeetWords/wiki/NEWPARA)  
 [NEWLINE](https://github.com/verachell/YeetWords/wiki/NEWLINE)  
-FORMAT  
+[FORMAT](https://github.com/verachell/YeetWords/wiki/FORMAT)  
 RECITE  
 WORDJOIN  
 UPCASE  
