@@ -24,7 +24,7 @@
 [NEWPARA](https://github.com/verachell/YeetWords/wiki/NEWPARA)  
 [NEWLINE](https://github.com/verachell/YeetWords/wiki/NEWLINE)  
 [FORMAT](https://github.com/verachell/YeetWords/wiki/FORMAT)  
-RECITE  
+[RECITE](https://github.com/verachell/YeetWords/wiki/RECITE)  
 WORDJOIN  
 UPCASE  
 LOWCASE  
