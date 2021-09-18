@@ -30,6 +30,6 @@
 [LOWCASE](https://github.com/verachell/YeetWords/wiki/LOWCASE)  
 [SUPCASE](https://github.com/verachell/YeetWords/wiki/SUPCASE)  
 [SLOWCASE](https://github.com/verachell/YeetWords/wiki/SLOWCASE)  
-DISPLAY  
+[DISPLAY](https://github.com/verachell/YeetWords/wiki/DISPLAY)  
 DESC  
 CALL  
