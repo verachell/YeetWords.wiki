@@ -5,9 +5,9 @@
 ## Contents
 ### General information
  
-[YeetWords basics: Your data, your program structure, and variables](https://github.com/verachell/YeetWords/wiki/YeetWords-basics:-Your-data-and-program-structure-and-variables)  
-[QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)   
-[AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)    
+- [YeetWords basics: Your data, your program structure, and variables](https://github.com/verachell/YeetWords/wiki/YeetWords-basics:-Your-data-and-program-structure-and-variables)   
+- [QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)   
+- [AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)    
 
 ### YeetWords commands and how to use them
 
@@ -20,7 +20,7 @@
 [SHIFT](https://github.com/verachell/YeetWords/wiki/SHIFT)   
 [SHUFFLE](https://github.com/verachell/YeetWords/wiki/SHUFFLE)   
 [WRITE](https://github.com/verachell/YeetWords/wiki/WRITE)  
-NEWCHAPTER  
+[NEWCHAPTER](https://github.com/verachell/YeetWords/wiki/NEWCHAPTER)  
 NEWPARA  
 NEWLINE  
 FORMAT  
