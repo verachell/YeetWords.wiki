@@ -14,7 +14,7 @@
 [ASSIGNLIST](https://github.com/verachell/YeetWords/wiki/ASSIGNLIST)  
 [ASSIGNCATALOG](https://github.com/verachell/YeetWords/wiki/ASSIGNCATALOG)    
 [LOOP](https://github.com/verachell/YeetWords/wiki/LOOP)   
-GEN  
+[GEN](https://github.com/verachell/YeetWords/wiki/GEN)   
 ASSIGNGEN  
 REFGENDER  
 SHIFT  
