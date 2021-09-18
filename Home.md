@@ -26,7 +26,7 @@
 [FORMAT](https://github.com/verachell/YeetWords/wiki/FORMAT)  
 [RECITE](https://github.com/verachell/YeetWords/wiki/RECITE)  
 [WORDJOIN](https://github.com/verachell/YeetWords/wiki/WORDJOIN)  
-UPCASE  
+[UPCASE](https://github.com/verachell/YeetWords/wiki/UPCASE)  
 LOWCASE  
 SUPCASE  
 SLOWCASE  
