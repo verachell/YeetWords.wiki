@@ -27,7 +27,7 @@
 [RECITE](https://github.com/verachell/YeetWords/wiki/RECITE)  
 [WORDJOIN](https://github.com/verachell/YeetWords/wiki/WORDJOIN)  
 [UPCASE](https://github.com/verachell/YeetWords/wiki/UPCASE)  
-LOWCASE  
+[LOWCASE](https://github.com/verachell/YeetWords/wiki/LOWCASE)  
 SUPCASE  
 SLOWCASE  
 DISPLAY  
