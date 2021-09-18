@@ -17,7 +17,7 @@
 [GEN](https://github.com/verachell/YeetWords/wiki/GEN)   
 [ASSIGNGEN](https://github.com/verachell/YeetWords/wiki/ASSIGNGEN)  
 [REFGENDER](https://github.com/verachell/YeetWords/wiki/REFGENDER)  
-SHIFT  
+[SHIFT](https://github.com/verachell/YeetWords/wiki/SHIFT)   
 SHUFFLE  
 WRITE  
 NEWCHAPTER  
