@@ -31,5 +31,5 @@
 [SUPCASE](https://github.com/verachell/YeetWords/wiki/SUPCASE)  
 [SLOWCASE](https://github.com/verachell/YeetWords/wiki/SLOWCASE)  
 [DISPLAY](https://github.com/verachell/YeetWords/wiki/DISPLAY)  
-DESC  
+[DESC](https://github.com/verachell/YeetWords/wiki/DESC)  
 CALL  
