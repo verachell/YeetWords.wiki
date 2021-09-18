@@ -1,4 +1,3 @@
-## YeetWords basics: Your data, your program structure, and variables
 This page can be thought of as a theory counterpart to the [QuickStart Tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial), they are two sides of the same coin. 
 
 The tutorial is the hands-on guide for getting started, whereas this page is much shorter and contains the foundational basics - it is more of a theory page but you will need it at some point. 
@@ -188,31 +187,24 @@ YeetWords warnings come in two flavors: mild and severe, and contain similar inf
 
 It is well worth heeding severe warnings; the most common of these is in the WRITE command where no word can be found to substitute for a word substition code. In that situation, it will use the word SOMETHING to replace with, and this will not look good in your story. The most common causes/fixes for this are: your word substitution code and your word list variable name do not match - possibly a spelling mistake, OR omitting to add that word list variable into the word catalog used in the WRITE command.
 
-> ### Behind-the-scenes info [ignore this unless you are interested in how it works]
-> Before execution of commands, YeetWords converts the user program into a nested array to reflect nested structures. For example, consider the following code:
-> 
-> 
->> WRITE sfolder wfolder 10
-> 
->> LOOP 6
-> 
->> NEWCHAPTER
-> 
->> LOOP 8
-> 
->> SHIFT person
-> 
->> WRITE sfolder wfolder 5
-> 
->> LOOPEND
-> 
->> LOOPEND
-> 
->> WRITE sfolder wfolder
-> 
-> This would get translated into a nested structure a bit like this:
->
-> [WRITE sfolder wfolder 10 [LOOP 6, NEWCHAPTER [LOOP 8, SHIFT person, WRITE sfolder wfolder 5, LOOPEND] LOOPEND] WRITE sfolder wfolder]
->
-> In reality, the resultant nested structure stores not only the command but also the line number for error reporting purposes. For the sake of clarity the line number was omitted in this example, as were quotation marks surrounding each line (each line is really a string). I've shown the program structure as an array here, but it's really an array of hash, with :linenum and :comline as the keys.
+## Behind-the-scenes info [ignore this unless you are interested in how it works]
+Before execution of commands, YeetWords converts the user program into a nested array to reflect nested structures. For example, consider the following code:
+ 
+```
+WRITE sfolder wfolder 10 
+LOOP 6 
+NEWCHAPTER 
+LOOP 8
+SHIFT person
+WRITE sfolder wfolder 5
+LOOPEND
+LOOPEND
+WRITE sfolder wfolder
+```
+ 
+This would get translated into a nested structure a bit like this:
+
+```[WRITE sfolder wfolder 10 [LOOP 6, NEWCHAPTER [LOOP 8, SHIFT person, WRITE sfolder wfolder 5, LOOPEND] LOOPEND] WRITE sfolder wfolder]```
+  
+In reality, the resultant nested structure stores not only the command but also the line number for error reporting purposes. For the sake of clarity the line number was omitted in this example, as were quotation marks surrounding each line (each line is really a string). I've shown the program structure as an array here, but it's really an array of hash, with :linenum and :comline as the keys.
 
