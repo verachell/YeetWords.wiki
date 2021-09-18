@@ -5,7 +5,7 @@
 ## Contents
 ### General information
 
-QuickStart tutorial  
+[QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)  
 Program structure and variables  
 AutoRead functionality  
 
