@@ -16,7 +16,7 @@
 [LOOP](https://github.com/verachell/YeetWords/wiki/LOOP)   
 [GEN](https://github.com/verachell/YeetWords/wiki/GEN)   
 [ASSIGNGEN](https://github.com/verachell/YeetWords/wiki/ASSIGNGEN)  
-REFGENDER  
+[REFGENDER](https://github.com/verachell/YeetWords/wiki/REFGENDER)  
 SHIFT  
 SHUFFLE  
 WRITE  
