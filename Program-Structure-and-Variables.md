@@ -167,20 +167,20 @@ An error will automatically cause the program to halt at the point where the err
 
 The program should not drop out into the Ruby interpreter (if that is the case, it would be basically look like a program halt with several lines of confusing-looking info where each line is NOT preceeded by a Y|), but if it does, please raise an issue on the repo with as much info as possible, and/or contact me at veranote@tutanota.com
 
-***
+***  
 
-**Here is an example of the normal YeetWords error handling system:**
+**Here is an example of the normal YeetWords error handling system:**  
 This is a normal response to an error:
 
 ![YeetWords error handling system](https://github.com/verachell/Documentation-Images/blob/3ce4e5e57a804228802c8b2c7b29ff89de6c37dc/yeetwords-images/YeetWords-error-report-example_500.jpg)
 
-***
-** You should NOT drop out into the Ruby interpreter like this - if you do, please contact me!**
+***  
+**You should NOT drop out into the Ruby interpreter like this - if you do, please contact me!**  
 Send as much info as possible - raise an issue on the repo or email veranote@tutanota.com
 
 ![Dropping out into the Ruby interpreter](https://github.com/verachell/Documentation-Images/blob/3ce4e5e57a804228802c8b2c7b29ff89de6c37dc/yeetwords-images/Ruby-interpreter-example_500.jpg)
 
-***
+***  
 
 
 ### Warnings
