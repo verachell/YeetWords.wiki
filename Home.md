@@ -7,7 +7,7 @@
 
 [QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)  
 [Program structure and variables](https://github.com/verachell/YeetWords/wiki/Program-Structure-and-Variables)  
-AutoRead functionality  
+[AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)  
 
 ### YeetWords commands and how to use them
 
