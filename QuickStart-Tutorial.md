@@ -277,7 +277,7 @@ In the case of dialogue, it is really up to you how you want to handle that - wh
 
 If you wish to specify dialogue with quotes in an ASSIGNLIST command, you may use quotation marks, but you still need to surround the whole thing with quotation marks to show it's a string literal. Don't worry, it will work fine. Here is an example:
 
-ASSIGNLIST dialog = ""My goodness!" he exclaimed. "That's a rather long string literal", he added"
+```ASSIGNLIST dialog = ""My goodness!" he exclaimed. "That's a rather long string literal", he added"```
 
 The above is perfectly valid; you can use double quotes and nested quotes. 
 
