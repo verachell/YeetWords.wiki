@@ -18,7 +18,7 @@
 [ASSIGNGEN](https://github.com/verachell/YeetWords/wiki/ASSIGNGEN)  
 [REFGENDER](https://github.com/verachell/YeetWords/wiki/REFGENDER)  
 [SHIFT](https://github.com/verachell/YeetWords/wiki/SHIFT)   
-SHUFFLE  
+[SHUFFLE](https://github.com/verachell/YeetWords/wiki/SHUFFLE)   
 WRITE  
 NEWCHAPTER  
 NEWPARA  
