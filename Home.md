@@ -21,7 +21,7 @@
 [SHUFFLE](https://github.com/verachell/YeetWords/wiki/SHUFFLE)   
 [WRITE](https://github.com/verachell/YeetWords/wiki/WRITE)  
 [NEWCHAPTER](https://github.com/verachell/YeetWords/wiki/NEWCHAPTER)  
-NEWPARA  
+[NEWPARA](https://github.com/verachell/YeetWords/wiki/NEWPARA)  
 NEWLINE  
 FORMAT  
 RECITE  
