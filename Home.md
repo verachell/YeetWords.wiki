@@ -12,7 +12,7 @@
 ### YeetWords commands and how to use them
 
 [ASSIGNLIST](https://github.com/verachell/YeetWords/wiki/ASSIGNLIST)  
-ASSIGNCATALOG  
+[ASSIGNCATALOG](https://github.com/verachell/YeetWords/wiki/ASSIGNCATALOG)    
 LOOP   
 GEN  
 ASSIGNGEN  
