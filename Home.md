@@ -1,0 +1,37 @@
+## Welcome to the YeetWords wiki!
+
+![YeetWords cover image](https://github.com/verachell/Documentation-Images/blob/67063e810ca48c64dd45daa378251402755e9f4c/yeetwords-images/YeetWords-CoverImage_600.jpg)
+
+## Contents
+### General information
+
+QuickStart tutorial
+
+Program structure and variables
+
+AutoRead functionality
+
+### YeetWords commands and how to use them
+
+ASSIGNLIST
+ASSIGNCATALOG
+LOOP
+GEN
+ASSIGNGEN
+REFGENDER
+SHIFT
+SHUFFLE
+WRITE
+NEWCHAPTER
+NEWPARA
+NEWLINE
+FORMAT
+RECITE
+WORDJOIN
+UPCASE
+LOWCASE
+SUPCASE
+SLOWCASE
+DISPLAY
+DESC
+CALL
