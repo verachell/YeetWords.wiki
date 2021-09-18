@@ -22,7 +22,7 @@
 [WRITE](https://github.com/verachell/YeetWords/wiki/WRITE)  
 [NEWCHAPTER](https://github.com/verachell/YeetWords/wiki/NEWCHAPTER)  
 [NEWPARA](https://github.com/verachell/YeetWords/wiki/NEWPARA)  
-NEWLINE  
+[NEWLINE](https://github.com/verachell/YeetWords/wiki/NEWLINE)  
 FORMAT  
 RECITE  
 WORDJOIN  
