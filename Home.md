@@ -11,7 +11,7 @@
 
 ### YeetWords commands and how to use them
 
-ASSIGNLIST  
+[ASSIGNLIST](https://github.com/verachell/YeetWords/wiki/ASSIGNLIST)  
 ASSIGNCATALOG  
 LOOP   
 GEN  
