@@ -21,6 +21,6 @@ YeetWords gathers up all the files there and makes them into variables of type l
 What does YeetWords do with these lists? It actually puts them into a catalog straight away in special variable names. The catalog name is ```wfolder``` for the contents of the word folder, and ```sfolder``` for the contents of the sentence folder. These catalog variable names sfolder and wfolder can therefore be used throughout the program as needed. These are special variables that are created automatically for you, and they will always have these names. Also, all the list variable names (in the example given above, this would be noun, adjective and verb) may also be used throughout the program as needed.
 
 ### Naming your files
-It is always best to name your files using alphabet and number (alphanumeric) characters only, so avoid special characters like underscores or hyphens. This is because they presumably will be used to substitute for wordcodes, and the YeetWords wordcodes consist of alphanumeric characters.
+It is always best to name your files using alphabet and number (alphanumeric) characters only, so avoid special characters like underscores or hyphens. This is because you will want to use these to substitute for matching wordcodes, and wordcodes allow only alphanumeric characters.
 
 Remember that your file names are considered case-insensitive by YeetWords, so a file named ```Adjectives.txt``` is equivalent to ```adjectives.txt```, so make sure your file names are distinct in other ways than case. 
