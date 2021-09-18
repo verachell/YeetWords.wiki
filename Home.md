@@ -5,11 +5,9 @@
 ## Contents
 ### General information
 
-QuickStart tutorial
-
-Program structure and variables
-
-AutoRead functionality
+QuickStart tutorial  
+Program structure and variables  
+AutoRead functionality  
 
 ### YeetWords commands and how to use them
 
