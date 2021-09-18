@@ -1,4 +1,4 @@
-# YeetWords basics: Your data, your program structure, and variables
+## YeetWords basics: Your data, your program structure, and variables
 This page can be thought of as a theory counterpart to the [QuickStart Tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial), they are two sides of the same coin. 
 
 The tutorial is the hands-on guide for getting started, whereas this page is much shorter and contains the foundational basics - it is more of a theory page but you will need it at some point. 
