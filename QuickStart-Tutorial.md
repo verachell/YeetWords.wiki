@@ -164,7 +164,7 @@ GENEND
 
 Assuming you have the person gen we made earlier, you can do things like
 
-ASSIGNLIST person.carrying = person.carrying + dungeon.loot
+```ASSIGNLIST person.carrying = person.carrying + dungeon.loot```
 
 If you want to just have the person pick up just 1 item of loot, then you'd want to do something like this:
 ```
