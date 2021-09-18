@@ -1,4 +1,4 @@
-The LOOP command allows the repeating of sections of your YeetWords code. It consists of a start line beginning with LOOP and some optional parameters, then as many or as few lines of YeetWords code as you like, and ends with one of the end-style commands, for example LOOPEND, GENEND, DESCEND, or END. Everything in between these commands is repeated until the end condition occurs (this will be explained in a moment). Nested loops are allowed.
+The LOOP command allows the repeating of sections of your YeetWords code. It consists of a start line beginning with LOOP and an optional parameter, then as many or as few lines of YeetWords code as you like, and ends with one of the end-style commands, for example LOOPEND, GENEND, DESCEND, or END. Everything in between these commands is repeated until the end condition occurs (this will be explained in a moment). Nested loops are allowed.
 
 ## Start line syntax for a LOOP command
 LOOP *optional-amount*
