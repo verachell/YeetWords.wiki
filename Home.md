@@ -32,4 +32,4 @@
 [SLOWCASE](https://github.com/verachell/YeetWords/wiki/SLOWCASE)  
 [DISPLAY](https://github.com/verachell/YeetWords/wiki/DISPLAY)  
 [DESC](https://github.com/verachell/YeetWords/wiki/DESC)  
-CALL  
+[CALL](https://github.com/verachell/YeetWords/wiki/CALL)  
