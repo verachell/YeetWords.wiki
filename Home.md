@@ -13,7 +13,7 @@
 
 [ASSIGNLIST](https://github.com/verachell/YeetWords/wiki/ASSIGNLIST)  
 [ASSIGNCATALOG](https://github.com/verachell/YeetWords/wiki/ASSIGNCATALOG)    
-LOOP   
+[LOOP](https://github.com/verachell/YeetWords/wiki/LOOP)   
 GEN  
 ASSIGNGEN  
 REFGENDER  
