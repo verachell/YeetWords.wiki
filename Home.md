@@ -19,7 +19,7 @@
 [REFGENDER](https://github.com/verachell/YeetWords/wiki/REFGENDER)  
 [SHIFT](https://github.com/verachell/YeetWords/wiki/SHIFT)   
 [SHUFFLE](https://github.com/verachell/YeetWords/wiki/SHUFFLE)   
-WRITE  
+[WRITE](https://github.com/verachell/YeetWords/wiki/WRITE)  
 NEWCHAPTER  
 NEWPARA  
 NEWLINE  
