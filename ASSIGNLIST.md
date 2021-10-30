@@ -38,7 +38,7 @@ When *ExistingListOrCatalog* is a list, then the command will result in a subset
 #### Subsets of a catalog - new feature
 When *ExistingListOrCatalog* is a catalog, then the command will select a certain number of lists from within that catalog (the number of lists is specified by *number*). Those lists are then combined together to form one longer list, which is the result of this command.
 
-Some examples:
+#### Some examples:
 ```
 ASSIGNLIST randomtree randomtreeagain = trees 1
 ASSIGNLIST rhymingwords = rhymingcatalog 1
