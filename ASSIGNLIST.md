@@ -27,6 +27,7 @@ String literals within an ASSIGNLIST command may not contain a plus sign with a 
 Subset assignment syntax in the latest version (the dev branch which will shortly become v 1.1.0) has an additional feature which is absent from v 1.0.0. This is the ability to assign lists from subsets of catalogs (not just from subsets of lists).
 
 Subset assignment syntax is designed for creating a list which has random subset of unique items from an existing list or catalog. In this case, the syntax is:   
+
 ASSIGNLIST newnames = *ExistingListOrCatalog* *number*  
 
 where *number* refers to how many are in the subset (must be greater than zero).  If multiple variable names are on the left hand side of the = sign, they will hold identical contents to each other after this assignment; the results are not re-randomized for each variable assignment.
@@ -34,12 +35,20 @@ where *number* refers to how many are in the subset (must be greater than zero).
 #### Subsets of a list
 When *ExistingListOrCatalog* is a list, then the command will result in a subset of unique items from that list (the number of items are specified by *number*).
 
-#### Subsets of a catalog
+#### Subsets of a catalog - new feature
 This is the feature introduced in the new version of YeetWords. When *ExistingListOrCatalog* is a catalog, then the command will select a certain number of lists from within that catalog (the number of lists is specified by *number*). Those lists are then combined together to form one longer list, which is the result of this command.
+
+Some examples:
+```
+ASSIGNLIST randomtree randomtreeagain = trees 1
+ASSIGNLIST rhymingwords = rhymingcatalog 1
+ASSIGNLIST favecolors = colors 3
+ASSIGNLIST person.items = loot 2
+```
 
 ***
 
-### Older version: v 1.0.0
+#### Older version: v 1.0.0
 Subset assignment syntax is designed for creating a random subset of unique items from an existing list. In this case, the syntax is:   
 ASSIGNLIST newnames = *existinglist* *number*
 
