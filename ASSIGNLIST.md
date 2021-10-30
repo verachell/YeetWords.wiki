@@ -36,7 +36,7 @@ where *number* refers to how many are in the subset (must be greater than zero).
 When *ExistingListOrCatalog* is a list, then the command will result in a subset of unique items from that list (the number of items are specified by *number*).
 
 #### Subsets of a catalog - new feature
-This is the feature introduced in the new version of YeetWords. When *ExistingListOrCatalog* is a catalog, then the command will select a certain number of lists from within that catalog (the number of lists is specified by *number*). Those lists are then combined together to form one longer list, which is the result of this command.
+When *ExistingListOrCatalog* is a catalog, then the command will select a certain number of lists from within that catalog (the number of lists is specified by *number*). Those lists are then combined together to form one longer list, which is the result of this command.
 
 Some examples:
 ```
@@ -45,6 +45,7 @@ ASSIGNLIST rhymingwords = rhymingcatalog 1
 ASSIGNLIST favecolors = colors 3
 ASSIGNLIST person.items = loot 2
 ```
+The last assignment in the example above shows assignment to a list that is part of a gen. Such an assignment would affect the current gen item only.
 
 ***
 
