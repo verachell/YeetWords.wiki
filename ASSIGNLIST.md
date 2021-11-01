@@ -23,8 +23,8 @@ ASSIGNLIST list1 = list1 - "yet another string literal"
 String literals within an ASSIGNLIST command may not contain a plus sign with a space on either side of it, nor a minus sign with a space on either side of it. If such a sequence of characters is desired within a string literal, put it in a file for the auto-read functionality to grab, where this string can be used without repercussions.
 
 ## Subset assignment syntax
-### New version: dev branch / v 1.1.0
-Subset assignment syntax in the latest version (the dev branch which will shortly become v 1.1.0) has an additional feature which is absent from v 1.0.0. This is the ability to assign lists from subsets of catalogs (not just from subsets of lists).
+### Current version
+Subset assignment syntax in the latest version has an additional feature which is absent from v 1.0.x. This is the ability to assign lists from subsets of catalogs (not just from subsets of lists).
 
 Subset assignment syntax is designed for creating a list which has random subset of unique items from an existing list or catalog. In this case, the syntax is:   
 
@@ -47,26 +47,25 @@ ASSIGNLIST person.items = loot 2
 ```
 The last assignment in the example above shows assignment to a list that is part of a gen. Such an assignment would affect the current gen item only.
 
+**Important note:** In the situation where a larger number of items are requested than exist in the original list, a smaller list will be returned than what was requested - this may be an empty list if the original list is empty.
+
 ***
 
-#### Older version: v 1.0.0
-Subset assignment syntax is designed for creating a random subset of unique items from an existing list. In this case, the syntax is:   
+> #### For older version: v 1.0.x - deprecated. Ignore this. Info is here only for documentation purposes.
+>Subset assignment syntax is designed for creating a random subset of unique items from an existing list. In this case, the syntax is:   
 ASSIGNLIST newnames = *existinglist* *number*
 
-where *number* refers to how many are in the subset (must be greater than zero). If multiple variable names are on the left hand side of the = sign, they will hold identical contents to each other after this assignment; the results are not re-randomized for each variable assignment. 
+>where *number* refers to how many are in the subset (must be greater than zero). If multiple variable names are on the left hand side of the = sign, they will hold identical contents to each other after this assignment; the results are not re-randomized for each variable assignment. 
 
-Some examples:
+>Some examples:
 ```
 ASSIGNLIST randomtree randomtreeagain = trees 1
 ASSIGNLIST favecolors = colors 3
 ASSIGNLIST person.items = loot 2
 ```
-The last assignment in the example above shows assignment to a list that is part of a gen. Such an assignment would affect the current gen item only.
+>The last assignment in the example above shows assignment to a list that is part of a gen. Such an assignment would affect the current gen item only.
 
 ***
-
-
-**Important note:** In the situation where a larger number of items are requested than exist in the original list, a smaller list will be returned than what was requested - this may be an empty list if the original list is empty.
 
 ## Behind the scenes
 ASSIGNLIST (and indeed all the ASSIGN statements) in the regular assignment syntax mode works by: 
