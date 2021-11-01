@@ -68,7 +68,9 @@ When you open the new file that was produced, it'll look something like mine her
 
 Now, if you were doing a NaNoGenMo project, you could technically just do a longer version of that (50,000 words minimum) and it would qualify as a completion. But the story isn't very coherent, so let's see if we can come up with some improvements. To accomplish that, let's  move on and use some additional features of YeetWords. 
 
- > Tip: the numerical parameter for WRITE will take a number of words instead of a number of repeats. Just use the letter W to indicate that you're talking about words. So to get to 50,000 words, you would type ```WRITE sfolder wfolder 50000W``` 
+ > Tip: the numerical parameter for WRITE will take a number of words instead of a number of repeats. Just use the letter W to indicate that you're talking about words. So to get to 50,000 words, you would type ```WRITE sfolder wfolder 50000W```  \*
+
+\* **Important note:** Large loops (> 20000W) are causing problems in many cases. This is an error that is actively being looked into. See (https://github.com/verachell/YeetWords/issues/3).
 
 Looking back at our output, did you see how it added periods and spaces to the end of the sentences? You can have full control over that using the FORMAT command. It defaults to capitalizing the first letter of the sentence, replacing 'a' with 'an' as needed, and finally adding a period followed by a space at the end. So for now we'll just leave it set on the default.
 
