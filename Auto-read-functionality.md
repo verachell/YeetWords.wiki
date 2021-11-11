@@ -14,6 +14,8 @@ On the other hand, if you have more than one folder fulfilling those requirement
 ## How your file data should be organized
 Inside those folders, you should have text files containing lists of words or sentences, one per line. No brackets, braces or parentheses - just the word or sentence on a line, next one on next line, and so on. 
 
+Leading and trailing spaces are automatically removed; this is to make it easier for those who start with "messy" word data that comes with extra spaces that are otherwise frustrating to remove. Spaces in the middle are preserved.
+
 YeetWords gathers up all the files there and makes them into variables of type list. Each list has the variable name of the filename, without the .txt. These are then gathered up into a catalog. Let's look at a concrete example:
 
 >Suppose in the ```word``` folder you had 3 files, one called noun.txt, the other adjective.txt and the last one called verb.txt. Let's suppose you had 10 words in each list. The 10 words in the noun.txt file will go into a YeetWords list called noun; the 10 words in adjective.txt will go into a list called adjective, and the 10 words in verb.txt will go into a list called verb.
