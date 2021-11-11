@@ -21,6 +21,8 @@ ASSIGNCATALOG middledialog = alldialog - intro + questions
 ASSIGNCATALOG newcat1 newcat2 = oldcatalog + list1 - list2 + othercatalog
 ```
 
+**Important note:** If you make changes to one of the lists (e.g. via ASSIGNLIST) _after_ it's been assigned to a catalog, the value will not update itself in the catalog. Instead, you will need to re-assign it (typically by subtracting the list name from the catalog and then adding it again).
+
 ## Subset assignment syntax
 Subset assignment syntax is designed for creating a new catalog containing a random selection of lists from an existing catalog. In this case, the syntax is ASSIGNCATALOG newcatalogname = *existingcatalog* *number*
 
