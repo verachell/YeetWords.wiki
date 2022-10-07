@@ -1,7 +1,7 @@
 The ASSIGNCATALOG command is an assignment statement. It can create new catalogs or update existing ones. There are two different modes of using it; one is a regular assignment and the other is a subset.
 
 The syntax in both cases is  
-ASSIGNLIST *newnames* = ...
+ASSIGNCATALOG *newnames* = ...
 
 You can put any number of new variable names on the left hand side of the = sign for the new catalog. This is helpful if you want to create it under multiple different names. The more typical use case is just to have one new variable name.
 
