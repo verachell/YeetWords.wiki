@@ -300,7 +300,6 @@ If you got a word list file from someone else and it's all in capital letters, b
 
 You also have available the commands UPCASE (converts to all uppercase), SLOWCASE (only the first letter gets converted to lowercase), and SUPCASE (only the first letter gets converted to uppercase).
 
-### Output
 YeetWords defaults to producing markdown files, but if that's not convenient you can have it make html files instead using the OUTPUT command (see Wiki).
 
 #### Descs
