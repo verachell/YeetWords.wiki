@@ -65,4 +65,4 @@ F - subheading beginning and ending with newline(similar to ```<h2>``` tag in HT
 X - no formatting  
 
 ## Related commands
-WRITE, NEWPARA, NEWLINE, NEWCHAPTER
+WRITE, NEWPARA, NEWLINE, NEWCHAPTER, OUTPUT
