@@ -4,11 +4,13 @@
 
 ## Contents
 ### General information
+
+YeetWords is ready to use and is being actively developed. Releases are always tested before being published. Feel free to contact me or raise an issue if you have any suggestions or problems.
  
 - [YeetWords basics: Your data, your program structure, and variables](https://github.com/verachell/YeetWords/wiki/YeetWords-basics:-Your-data-and-program-structure-and-variables) - a theory counterpart to the QuickStart Tutorial - this also covers error reporting and how to contact me if you get stuck
 - [QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)   
 - [AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)  
-- [Future work / roadmap / dev info](https://github.com/users/verachell/projects/5) - all the YeetWords development information, such as future to-do's, etc is on the project page in the link. The information there is sufficient for further development - in other words, I do not hold additional dev info on my computer that isn't on the project page. Feel free to contact me or raise an issue if you have any suggestions or problems.
+- [Future work / roadmap / dev info](https://github.com/users/verachell/projects/5) - all the YeetWords development information, such as future to-do's, etc is on the project page in the link. The information there is sufficient for further development - in other words, I do not hold additional dev info on my computer that isn't on the project page. 
 
 ### YeetWords commands and how to use them
 
