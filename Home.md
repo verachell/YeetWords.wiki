@@ -11,6 +11,7 @@
 
 ### YeetWords commands and how to use them
 
+#### Assignment commands
 [ASSIGNLIST](https://github.com/verachell/YeetWords/wiki/ASSIGNLIST)  
 [ASSIGNCATALOG](https://github.com/verachell/YeetWords/wiki/ASSIGNCATALOG)    
 [LOOP](https://github.com/verachell/YeetWords/wiki/LOOP)   
@@ -19,17 +20,21 @@
 [REFGENDER](https://github.com/verachell/YeetWords/wiki/REFGENDER)  
 [SHIFT](https://github.com/verachell/YeetWords/wiki/SHIFT)   
 [SHUFFLE](https://github.com/verachell/YeetWords/wiki/SHUFFLE)   
+#### Writing and formatting commands
 [WRITE](https://github.com/verachell/YeetWords/wiki/WRITE)  
 [NEWCHAPTER](https://github.com/verachell/YeetWords/wiki/NEWCHAPTER)  
 [NEWPARA](https://github.com/verachell/YeetWords/wiki/NEWPARA)  
 [NEWLINE](https://github.com/verachell/YeetWords/wiki/NEWLINE)  
 [FORMAT](https://github.com/verachell/YeetWords/wiki/FORMAT)  
 [RECITE](https://github.com/verachell/YeetWords/wiki/RECITE)  
+#### Word manipulation commands
 [WORDJOIN](https://github.com/verachell/YeetWords/wiki/WORDJOIN)  
 [UPCASE](https://github.com/verachell/YeetWords/wiki/UPCASE)  
 [LOWCASE](https://github.com/verachell/YeetWords/wiki/LOWCASE)  
 [SUPCASE](https://github.com/verachell/YeetWords/wiki/SUPCASE)  
 [SLOWCASE](https://github.com/verachell/YeetWords/wiki/SLOWCASE)  
+#### Inspection commands
 [DISPLAY](https://github.com/verachell/YeetWords/wiki/DISPLAY)  
+#### User-defined sequences of commands
 [DESC](https://github.com/verachell/YeetWords/wiki/DESC)  
 [CALL](https://github.com/verachell/YeetWords/wiki/CALL)  
