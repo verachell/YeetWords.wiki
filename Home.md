@@ -5,7 +5,7 @@
 ## Contents
 ### General information
  
-- [YeetWords basics: Your data, your program structure, and variables](https://github.com/verachell/YeetWords/wiki/YeetWords-basics:-Your-data-and-program-structure-and-variables) - this also covers the error handling system, and what to do if you get stuck
+- [YeetWords basics: Your data, your program structure, and variables](https://github.com/verachell/YeetWords/wiki/YeetWords-basics:-Your-data-and-program-structure-and-variables) - this also covers error reporting and how to contact me if you get stuck
 - [QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)   
 - [AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)  
 - [Future work / roadmap / dev info](https://github.com/users/verachell/projects/5) - all the YeetWords development information, such as future to-do's, etc is on the project page in the link. The information there is sufficient for further development - in other words, I do not hold additional dev info on my computer that isn't on the project page. I'm actively developing it; feel free to contact me or raise an issue if you have any problems.
