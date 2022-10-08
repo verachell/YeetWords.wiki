@@ -16,7 +16,7 @@ When a sentence is formatted, each lettercode in the FORMAT parameters is applie
 
 The same lettercode may be specified twice within a format command, in which case it will be applied twice. It is difficult to think of a use case for this, but it is available if needed.
 
-If a WRITE command is encountered before a FORMAT command, then the default FORMAT lettercodes of ACPS are applied (= a/an substitution, capitalization of first letter, period at end, space at end).
+If unspecified (i.e. if a WRITE command is encountered before a FORMAT command), then the default FORMAT lettercodes of ACPS are applied (= a/an substitution, capitalization of first letter, period at end, space at end).
 
 **Note:** Users are not forced into applying a FORMAT; if desiring to do something where the user retains full control, then FORMAT X means no formatting.
 
