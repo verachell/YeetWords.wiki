@@ -283,6 +283,7 @@ If you wish to specify dialogue with quotes in an ASSIGNLIST command, you may us
 
 The above is perfectly valid; you can use double quotes and nested quotes. 
 
+YeetWords defaults to producing markdown files, but if that's not convenient you can have it make html files instead using the OUTPUT command (see Wiki).
 
 ### Save yourself a ton of typing - adding prefixes or suffixes to words, changing case, and making descs (code blocks)
 
@@ -299,8 +300,6 @@ If you got a word list file from someone else and it's all in capital letters, b
 ```LOWCASE lowitem = item```
 
 You also have available the commands UPCASE (converts to all uppercase), SLOWCASE (only the first letter gets converted to lowercase), and SUPCASE (only the first letter gets converted to uppercase).
-
-YeetWords defaults to producing markdown files, but if that's not convenient you can have it make html files instead using the OUTPUT command (see Wiki).
 
 #### Descs
 DESC is short for describe. It's a code block that you define and can execute at any point you want later. I wouldn't call it a function, since it's unable to accept any parameters, but it can certainly save you a lot of typing and/or copying and pasting of your YeetWords code.
