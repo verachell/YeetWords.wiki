@@ -3,7 +3,7 @@
 Welcome! Let's get you up and running right away. For the purposes of this tutorial, we'll create some short narratives.
 
 #### Make sure you have Ruby
-First, make sure you have Ruby installed on your machine. If not, it's easy to install. On PC, download the Ruby Installer for Windows at [rubyinstaller.org](https://rubyinstaller.org/). The latest version without devkit is all you need for this, but with devkit will work too. On Mac, you'll need the Homebrew package manager, you can get it at [https://brew.sh/](https://brew.sh/) and then you can install ruby by typing ```brew install ruby```.  On Linux, install via your package manager.
+First, make sure you have Ruby installed on your machine. If not, it's easy to install. On PC, download the Ruby Installer for Windows at [rubyinstaller.org](https://rubyinstaller.org/). The latest version without devkit is all you need for this, but with devkit will work too. After installing, you should restart your computer. On Mac, you'll need the Homebrew package manager, you can get it at [https://brew.sh/](https://brew.sh/) and then you can install ruby by typing ```brew install ruby```.  On Linux, install via your package manager.
 
 #### Make sure you have the yeetwords.rb file
 In your own working directory, make sure you have the ```yeetwords.rb``` file from GitHub - if not, [download it](https://github.com/verachell/YeetWords). Now you have everything you need to get started.
