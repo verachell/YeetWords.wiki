@@ -27,6 +27,7 @@
 [NEWLINE](https://github.com/verachell/YeetWords/wiki/NEWLINE)  
 [FORMAT](https://github.com/verachell/YeetWords/wiki/FORMAT)  
 [RECITE](https://github.com/verachell/YeetWords/wiki/RECITE)  
+[OUTPUT](https://github.com/verachell/YeetWords/wiki/OUTPUT)
 #### Word manipulation commands
 [WORDJOIN](https://github.com/verachell/YeetWords/wiki/WORDJOIN)  
 [UPCASE](https://github.com/verachell/YeetWords/wiki/UPCASE)  
