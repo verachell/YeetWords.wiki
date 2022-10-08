@@ -9,7 +9,7 @@
 - [QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial)   
 - [AutoRead functionality](https://github.com/verachell/YeetWords/wiki/Auto-read-functionality)  
 
-#### Interested in knowing what's coming next? 
+#### Upcoming features
 - [Future work / roadmap / dev info](https://github.com/users/verachell/projects/5) - all the YeetWords development information, such as future to-do's, etc is on the project page in the link. The information there is sufficient for further development - in other words, I do not hold additional dev info on my computer that isn't on the project page. Feel free to contact me or raise an issue if you have any suggestions or problems.
 
 ### YeetWords commands and how to use them
