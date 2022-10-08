@@ -5,7 +5,7 @@
 ## Contents
 ### General information
 
-YeetWords is ready to use and is being actively developed. Releases are always tested before being published. Feel free to contact me or raise an issue if you have any suggestions or problems.
+YeetWords is ready to use and is being actively developed. Feel free to contact me or raise an issue if you have any suggestions or problems.
  
 
 - [QuickStart tutorial](https://github.com/verachell/YeetWords/wiki/QuickStart-Tutorial) - beginners should start here. The info in this section is sufficient for anyone to create a NaNoGenMo program.
