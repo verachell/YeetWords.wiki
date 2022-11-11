@@ -51,24 +51,6 @@ The last assignment in the example above shows assignment to a list that is part
 
 **Important note:** In the situation where a larger number of items are requested than exist in the original list, a smaller list will be returned than what was requested - this may be an empty list if the original list is empty.
 
-***
-
-> #### For older version: v 1.0.x - deprecated. Ignore this. Info is here only for documentation purposes.
->Subset assignment syntax is designed for creating a random subset of unique items from an existing list. In this case, the syntax is:   
-ASSIGNLIST newnames = *existinglist* *number*
-
->where *number* refers to how many are in the subset (must be greater than zero). If multiple variable names are on the left hand side of the = sign, they will hold identical contents to each other after this assignment; the results are not re-randomized for each variable assignment. 
-
->Some examples:
-```
-ASSIGNLIST randomtree randomtreeagain = trees 1
-ASSIGNLIST favecolors = colors 3
-ASSIGNLIST person.items = loot 2
-```
->The last assignment in the example above shows assignment to a list that is part of a gen. Such an assignment would affect the current gen item only.
-
-***
-
 ## Behind the scenes
 ASSIGNLIST (and indeed all the ASSIGN statements) in the regular assignment syntax mode works by: 
 
