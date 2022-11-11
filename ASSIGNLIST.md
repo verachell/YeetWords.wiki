@@ -7,14 +7,16 @@ You can put any number of new variable names on the left hand side of the = sign
 
 ## Regular assignment syntax
 
-To use with regular assignment syntax, use ASSIGNLIST newnames = *assignment expression*
+To use with regular assignment syntax, use ASSIGNLIST newnames = *assignment-expression*
 
-Where *assignment expression* involves one or more lists and/or string literals; if more than one item is on the right hand side, then + or - signs indicate what is being added and what is being subtracted. The order of operations on *assignment expression* is from left to right. Duplicates are removed from the resultant list to ensure only unique items remain.
+Where *assignment-expression* involves one or more lists and/or string literals; if more than one item is on the right hand side, then + or - signs indicate what is being added and what is being subtracted. The order of operations on *assignment-expression* is from left to right. Duplicates are removed from the resultant list to ensure only unique items remain.
+
+**Nested double quotes are allowed in string literals;** see examples below
 
 Some examples:
 ```
 ASSIGNLIST list1 = list2 
-ASSIGNLIST list1 = list3 - "this string literal" + "another string literal" - list4
+ASSIGNLIST list1 = list3 - ""Hello", he said." + "another string literal" - list4
 ASSIGNLIST list1 otherlist = list5 + "a string literal"
 ASSIGNLIST list1 = list1 - "yet another string literal"
 ```
