@@ -283,7 +283,7 @@ If you wish to specify dialogue with quotes in an ASSIGNLIST command, you may us
 
 The above is perfectly valid; you can use double quotes and nested quotes. 
 
-YeetWords defaults to producing markdown files, but if that's not convenient you can have it make html files instead using the OUTPUT command (see Wiki).
+YeetWords defaults to producing markdown files, but if that's not convenient you can have it make html files instead using the OUTPUT command (see Wiki). In either case, the same FORMAT parameters will give the same final look regardless of whether you're outputting Markdown or html.
 
 ### Save yourself a ton of typing - adding prefixes or suffixes to words, changing case, and making descs (code blocks)
 
